@@ -1,0 +1,8 @@
+backends = [
+  "aqua:tiny-earth-moon/outskirts",
+  { full = "github:tiny-earth-moon/outskirts", attestations_since = "3.21.1", min_version = "3.20.0" },
+]
+description = "Find unused code at the outskirts of your Swift project (a community-maintained fork of Periphery)"
+os = ["macos"]
+test = { cmd = "outskirts --version", expected = "{{version}}" }
+version_order = "semver"
